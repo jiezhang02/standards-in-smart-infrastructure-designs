@@ -1,0 +1,179 @@
+industry,articles_in_industry,standard_or_protocol,articles,share_pct
+agriculture-rural,294,H.264,32,10.88
+agriculture-rural,294,SIP,13,4.42
+agriculture-rural,294,ONVIF,11,3.74
+agriculture-rural,294,ISO/IEC 27001,10,3.4
+agriculture-rural,294,RFC 3261,10,3.4
+agriculture-rural,294,H.265,10,3.4
+agriculture-rural,294,NB-IoT,9,3.06
+agriculture-rural,294,RS-485,8,2.72
+agriculture-rural,294,SNMP,6,2.04
+agriculture-rural,294,EN 50600,6,2.04
+agriculture-rural,294,ITU-T H.323,6,2.04
+agriculture-rural,294,IPv6,5,1.7
+agriculture-rural,294,IEC 62676,5,1.7
+agriculture-rural,294,ISO/IEC 11801,5,1.7
+agriculture-rural,294,LoRaWAN,4,1.36
+culture-tourism,1000,RS-485,73,7.3
+culture-tourism,1000,H.264,72,7.2
+culture-tourism,1000,PoE,50,5.0
+culture-tourism,1000,ONVIF,48,4.8
+culture-tourism,1000,SNMP,40,4.0
+culture-tourism,1000,IEC 62676,32,3.2
+culture-tourism,1000,IEC 60839,31,3.1
+culture-tourism,1000,RTSP,31,3.1
+culture-tourism,1000,IEC 62305,30,3.0
+culture-tourism,1000,RFC 3261,30,3.0
+culture-tourism,1000,EN 50600,29,2.9
+culture-tourism,1000,IPv6,23,2.3
+culture-tourism,1000,H.265,21,2.1
+culture-tourism,1000,BACnet,21,2.1
+culture-tourism,1000,Modbus,20,2.0
+education,1689,H.264,53,3.14
+education,1689,IPv6,48,2.84
+education,1689,RS-485,46,2.72
+education,1689,PoE,39,2.31
+education,1689,SNMP,34,2.01
+education,1689,ISO/IEC 11801,29,1.72
+education,1689,RTSP,26,1.54
+education,1689,ISO 9001,26,1.54
+education,1689,EN 50600,20,1.18
+education,1689,IEEE 802,14,0.83
+education,1689,Zigbee,13,0.77
+education,1689,SIP,13,0.77
+education,1689,IEC 62676,13,0.77
+education,1689,IEEE 802.3,12,0.71
+education,1689,ONVIF,11,0.65
+energy-water-environment,1038,H.264,34,3.28
+energy-water-environment,1038,RS-485,31,2.99
+energy-water-environment,1038,ONVIF,25,2.41
+energy-water-environment,1038,SNMP,20,1.93
+energy-water-environment,1038,RFC 3261,19,1.83
+energy-water-environment,1038,RTSP,19,1.83
+energy-water-environment,1038,SIP,19,1.83
+energy-water-environment,1038,H.265,15,1.45
+energy-water-environment,1038,ISO 9001,15,1.45
+energy-water-environment,1038,Modbus,15,1.45
+energy-water-environment,1038,ISO/IEC 27001,13,1.25
+energy-water-environment,1038,IEC 61970,13,1.25
+energy-water-environment,1038,PoE,11,1.06
+energy-water-environment,1038,NB-IoT,8,0.77
+energy-water-environment,1038,IEC 62305,7,0.67
+general-technology,1058,ISO/IEC 27001,100,9.45
+general-technology,1058,SNMP,57,5.39
+general-technology,1058,EN 50600,35,3.31
+general-technology,1058,IPv6,24,2.27
+general-technology,1058,ISO 9001,22,2.08
+general-technology,1058,ISO/IEC 11801,17,1.61
+general-technology,1058,IEC 62305,17,1.61
+general-technology,1058,RS-485,13,1.23
+general-technology,1058,H.264,12,1.13
+general-technology,1058,NFPA 72,12,1.13
+general-technology,1058,ISO 14001,10,0.95
+general-technology,1058,SIP,9,0.85
+general-technology,1058,IEC 60364,9,0.85
+general-technology,1058,IEC 62676,8,0.76
+general-technology,1058,ISO 9002,7,0.66
+government-data,825,ISO/IEC 27001,35,4.24
+government-data,825,SIP,21,2.55
+government-data,825,SNMP,18,2.18
+government-data,825,H.264,12,1.45
+government-data,825,RFC 3261,11,1.33
+government-data,825,ONVIF,10,1.21
+government-data,825,ISO 9001,7,0.85
+government-data,825,EN 50600,7,0.85
+government-data,825,ISO 14721,5,0.61
+government-data,825,RTSP,5,0.61
+government-data,825,RS-485,4,0.48
+government-data,825,ISO/IEC 11801,4,0.48
+government-data,825,ISO 10006,3,0.36
+government-data,825,H.265,3,0.36
+government-data,825,IEC 62676,3,0.36
+healthcare,1558,HL7,97,6.23
+healthcare,1558,DICOM,85,5.46
+healthcare,1558,ISO/IEC 27001,68,4.36
+healthcare,1558,H.264,60,3.85
+healthcare,1558,PoE,39,2.5
+healthcare,1558,SNMP,39,2.5
+healthcare,1558,RS-485,37,2.37
+healthcare,1558,SIP,34,2.18
+healthcare,1558,EN 50600,30,1.93
+healthcare,1558,ONVIF,20,1.28
+healthcare,1558,ITU-T H.323,20,1.28
+healthcare,1558,RFC 3261,17,1.09
+healthcare,1558,ISO 9001,15,0.96
+healthcare,1558,Modbus,15,0.96
+healthcare,1558,BACnet,15,0.96
+industry-logistics,768,SNMP,48,6.25
+industry-logistics,768,RS-485,41,5.34
+industry-logistics,768,IPv6,30,3.91
+industry-logistics,768,H.264,26,3.39
+industry-logistics,768,Modbus,24,3.12
+industry-logistics,768,SIP,23,2.99
+industry-logistics,768,RTSP,21,2.73
+industry-logistics,768,PoE,20,2.6
+industry-logistics,768,IEEE 802,19,2.47
+industry-logistics,768,IEC 62305,17,2.21
+industry-logistics,768,IEC 62676,15,1.95
+industry-logistics,768,ONVIF,15,1.95
+industry-logistics,768,IEEE 802.3x,13,1.69
+industry-logistics,768,ISO/IEC 27001,13,1.69
+industry-logistics,768,IEC 60839,12,1.56
+low-altitude-drones,207,H.264,13,6.28
+low-altitude-drones,207,MQTT,4,1.93
+low-altitude-drones,207,SNMP,2,0.97
+low-altitude-drones,207,IPv6,1,0.48
+low-altitude-drones,207,IEEE 802.3u,1,0.48
+low-altitude-drones,207,IEEE 802.3,1,0.48
+low-altitude-drones,207,IEEE 802.3ab,1,0.48
+low-altitude-drones,207,ISO 9001,1,0.48
+low-altitude-drones,207,RS-485,1,0.48
+low-altitude-drones,207,RFC 3261,1,0.48
+low-altitude-drones,207,ONVIF,1,0.48
+low-altitude-drones,207,H.265,1,0.48
+low-altitude-drones,207,ISO/IEC 27001,1,0.48
+public-safety-justice,1353,H.264,152,11.23
+public-safety-justice,1353,ONVIF,113,8.35
+public-safety-justice,1353,RFC 3261,95,7.02
+public-safety-justice,1353,SNMP,79,5.84
+public-safety-justice,1353,SIP,78,5.76
+public-safety-justice,1353,RS-485,77,5.69
+public-safety-justice,1353,H.265,52,3.84
+public-safety-justice,1353,PoE,48,3.55
+public-safety-justice,1353,RTSP,46,3.4
+public-safety-justice,1353,IEC 62676,33,2.44
+public-safety-justice,1353,IEC 60839,31,2.29
+public-safety-justice,1353,EN 50600,25,1.85
+public-safety-justice,1353,ISO/IEC 11801,24,1.77
+public-safety-justice,1353,ISO/IEC 27001,22,1.63
+public-safety-justice,1353,IPv6,21,1.55
+transport,1873,H.264,161,8.6
+transport,1873,ONVIF,125,6.67
+transport,1873,RFC 3261,104,5.55
+transport,1873,RS-485,99,5.29
+transport,1873,SNMP,80,4.27
+transport,1873,H.265,58,3.1
+transport,1873,RTSP,57,3.04
+transport,1873,SIP,47,2.51
+transport,1873,IEC 62676,37,1.98
+transport,1873,PoE,36,1.92
+transport,1873,IPv6,34,1.82
+transport,1873,IEC 62305,29,1.55
+transport,1873,ISO/IEC 27001,28,1.49
+transport,1873,EN 50600,27,1.44
+transport,1873,IEC 60839,23,1.23
+urban-infrastructure,2225,H.264,100,4.49
+urban-infrastructure,2225,ONVIF,82,3.69
+urban-infrastructure,2225,ISO/IEC 27001,75,3.37
+urban-infrastructure,2225,RFC 3261,72,3.24
+urban-infrastructure,2225,SNMP,71,3.19
+urban-infrastructure,2225,SIP,62,2.79
+urban-infrastructure,2225,RS-485,47,2.11
+urban-infrastructure,2225,IEC 62676,38,1.71
+urban-infrastructure,2225,IPv6,32,1.44
+urban-infrastructure,2225,NB-IoT,32,1.44
+urban-infrastructure,2225,ISO 9001,32,1.44
+urban-infrastructure,2225,ISO/IEC 11801,31,1.39
+urban-infrastructure,2225,PoE,31,1.39
+urban-infrastructure,2225,EN 50600,31,1.39
+urban-infrastructure,2225,IEC 60839,30,1.35
