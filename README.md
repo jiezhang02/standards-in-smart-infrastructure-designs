@@ -9,6 +9,8 @@ infrastructure, energy and water, and more.
 The articles themselves are a free reference library at **[lalogo.ai](https://lalogo.ai/en/)**.
 This dataset is the counting behind them.
 
+![Most-cited standards and protocols](top-standards.png)
+
 ## Files
 
 | File | Rows | What it holds |
