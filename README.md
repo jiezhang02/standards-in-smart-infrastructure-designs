@@ -1,47 +1,43 @@
 # Standards and protocols cited in smart-infrastructure solution designs
 
-An open dataset: how often each international standard and communication protocol is
-referenced across **13,888 English-language engineering solution-design articles**
-(drawn from **1,182 source project documents**) covering smart infrastructure and
-public-sector technology — transport, healthcare, education, public safety, urban
-infrastructure, energy and water, and more.
+An open dataset: how many of **1,182 smart-infrastructure and public-sector solution
+documents** name each of 27 common standards and communication protocols. The documents
+are the sources behind the free reference library at **[lalogo.ai](https://lalogo.ai/en/)**.
 
-The articles themselves are a free reference library at **[lalogo.ai](https://lalogo.ai/en/)**.
-This dataset is the counting behind them.
+Full write-up: <https://lalogo.ai/en/data/standards-in-smart-infrastructure/>
 
 ![Most-cited standards and protocols](top-standards.png)
 
+## Correction, 30 December 2026 (version 2)
+
+Version 1 (29 December) counted the English articles. When those articles were written,
+Chinese national standard numbers had been replaced with international counterparts (for
+example GB/T 28181 became ONVIF and RFC 3261), so version 1 overstated several entries:
+it gave ISO/IEC 27001 as 14.6% of documents, EN 50600 as 13.3% and IEC 62676 as 14.0%.
+In the original documents the figures are 2.5%, 0.1% and 0%. Version 1 also wrongly said
+that names such as ONVIF appeared verbatim in the sources in all cases. **Version 2 counts
+the original Chinese documents directly. Please do not use version 1.**
+
 ## Files
 
-| File | Rows | What it holds |
-| --- | --- | --- |
-| `standards-overall.csv` | 393 | Every standard/protocol found, with the number and share of articles that cite it, and the number and share of source documents. |
-| `standards-by-industry.csv` | — | The top 15 standards/protocols for each of 12 industries. |
+| File | What it holds |
+| --- | --- |
+| `standards-overall.csv` | 27 standards and protocols with the number and share of source documents that name each. |
+| `standards-by-industry.csv` | The same counts for each of 12 industries. |
 
 ## Headline findings
 
-- **H.264** (video coding) is the most-referenced technical spec: it appears in **29.6% of source documents** — three times as often as its successor H.265.
-- Operations and transport protocols dominate the long tail: **SNMP 21.6%**, **RS-485 21.2%**, **ONVIF 18.0%**, **SIP/RFC 3261 15.7%** of documents.
-- The most-cited information-security standard is **ISO/IEC 27001** (14.6% of documents).
-- Industry shapes the stack: healthcare designs lead with **HL7 (6.2%)** and **DICOM (5.5%)**; public-safety designs cite **H.264** in **11.2%** of articles, more than three times the rate in education.
+- **H.264** is named in **33.2%** of documents and **RS-485** in **32.8%**.
+- **H.265** is named in **12.0%**, so H.264 leads it by almost three to one.
+- China's video networking standard **GB/T 28181 (18.4%)** is named more often than **ONVIF (15.8%)**.
+- Healthcare is different: **DICOM (30.1%)** and **HL7 (28.7%)** come first.
 
-## Method
+## Method and limits
 
-Each article's body and key points were scanned for a fixed list of standards and
-protocol identifiers (ISO/IEC, IEC, IEEE, ITU-T, RFC, EN, NFPA numbers, and named
-protocols such as H.264, SNMP, RS-485, ONVIF, SIP, HL7, DICOM, Modbus, BACnet,
-MQTT, LoRaWAN). Identifiers were normalised (spacing, suffixes) and de-duplicated per
-article and per source document before counting.
-
-## Important limitation (read before citing)
-
-The source documents are Chinese engineering solution documents, rewritten and
-translated into English. **Some of the international standard numbers (ISO/IEC, IEC,
-EN) were mapped from the Chinese national (GB) standards cited in the originals, so
-the specific standard numbers should be read as indicative, not authoritative.**
-The **protocol and technology names** (H.264, H.265, SNMP, RS-485, ONVIF, SIP, RTSP,
-HL7, DICOM, Modbus, PoE, IPv6) appear verbatim in the source text and are the most
-reliable part of the dataset.
+Keyword matching on the text of the original Chinese-language documents, once per
+document. A mention is not the same as a requirement. The list of 27 terms was chosen by
+us, so a standard that is missing from the table was not counted, not absent. The
+documents come from the Chinese market and are not a random sample.
 
 ## License
 
